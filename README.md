@@ -13,4 +13,7 @@ Soy Ingeniero Comercial y Magíster en Ingeniería Industrial, y actualmente est
 ¿Cuáles son tus experiencias previas?
 Cuento con experiencia en cargos directivos, control de calidad, auditoría de marcos de control interno, modelos de cumplimiento y gestión de riesgos. También poseo experiencia como relator en materias relacionadas con gestión de riesgos. Esta trayectoria me ha permitido desarrollar una visión integral de las organizaciones y capacidad para desenvolverme en contextos complejos.
 
+¿Cómo pueden contactarte?
+Pueden contactarme mediante mi perfil profesional en LinkedIn:
+
 https://www.linkedin.com/in/felipe-amun%C3%A1tegui-bustos-94808717/
